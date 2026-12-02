@@ -120,6 +120,13 @@
       "autograder": "default",
       "feedback_pr": true,
       "no_autograder": true,
+      "due": "2027-01-22T22:59:00Z",
+      "due_meta": {
+        "input": "2027-01-22T23:59:00",
+        "zone": "Europe/Rome",
+        "offset": "+01:00",
+        "source": "auto-detected"
+      },
       "max_group_size": 10,
       "team_formation": "teacher",
       "repo_visibility": "public",
